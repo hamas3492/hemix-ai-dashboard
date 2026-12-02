@@ -1,8 +1,16 @@
 text,actual,predicted
-thank you,thanks,goodbye
-assalam o alaikum,greeting,goodbye
-صبح بخیر,greeting,goodbye
-real person needed,human_support,goodbye
-اتوار کو کھلا ہوتا ہے,business_hours,product_availability
-میرا آرڈر خراب آیا ہے,complaint,order_status
-do you have this in black,product_availability,business_hours
+koi banda bhejo,human_support,product_price
+shikayat karni hai,complaint,human_support
+talk later,goodbye,human_support
+بہت برا تجربہ رہا,complaint,thanks
+شب بخیر,goodbye,greeting
+آرڈر روانہ ہوا ہے کیا,order_status,product_price
+kitne ka hai,product_price,order_status
+کیا کوئی موجود ہے,greeting,product_availability
+kaam ke auqaat,business_hours,thanks
+میرے آرڈر کا کیا ہوا,order_status,product_price
+aoa,greeting,business_hours
+دستیاب ہے کیا,product_availability,product_price
+greetings,greeting,business_hours
+i need a manager,human_support,order_status
+بعد میں بات کرتے ہیں,goodbye,business_hours

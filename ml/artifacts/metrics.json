@@ -1,7 +1,7 @@
 {
-  "evaluated_at": "2026-12-02T06:39:57.827362+00:00",
-  "dataset": "dataset_template.csv",
-  "rows": 108,
+  "evaluated_at": "2026-12-02T06:45:54.422703+00:00",
+  "dataset": "dataset_v2.csv",
+  "rows": 269,
   "intents": [
     "business_hours",
     "complaint",
@@ -13,44 +13,44 @@
     "product_price",
     "thanks"
   ],
-  "best_model": "Linear SVM",
+  "best_model": "Multinomial Naive Bayes",
   "split": {
     "test_size": 0.2,
     "folds": 5,
     "random_state": 42
   },
   "metrics": {
-    "Linear SVM": {
-      "accuracy": 0.6818,
-      "precision": 0.8069,
-      "recall": 0.6852,
-      "f1": 0.6889
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.7222,
+      "precision": 0.7608,
+      "recall": 0.7222,
+      "f1": 0.719
     }
   },
   "comparison": [
     {
       "model": "Multinomial Naive Bayes",
-      "accuracy": 0.5909,
-      "precision": 0.7751,
-      "recall": 0.6111,
-      "f1": 0.6284,
-      "cv_f1": 0.4284
+      "accuracy": 0.7222,
+      "precision": 0.7608,
+      "recall": 0.7222,
+      "f1": 0.719,
+      "cv_f1": 0.6359
     },
     {
       "model": "Logistic Regression",
-      "accuracy": 0.5909,
-      "precision": 0.7537,
-      "recall": 0.6111,
-      "f1": 0.6169,
-      "cv_f1": 0.4386
+      "accuracy": 0.7037,
+      "precision": 0.7107,
+      "recall": 0.7037,
+      "f1": 0.6995,
+      "cv_f1": 0.6709
     },
     {
       "model": "Linear SVM",
-      "accuracy": 0.6818,
-      "precision": 0.8069,
+      "accuracy": 0.6852,
+      "precision": 0.675,
       "recall": 0.6852,
-      "f1": 0.6889,
-      "cv_f1": 0.4762
+      "f1": 0.6736,
+      "cv_f1": 0.6531
     }
   ]
 }

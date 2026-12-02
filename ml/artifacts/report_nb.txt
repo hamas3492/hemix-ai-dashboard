@@ -1,17 +1,17 @@
-best model: Linear SVM
+best model: Multinomial Naive Bayes
 
                       precision    recall  f1-score   support
 
-      business_hours       0.50      0.50      0.50         2
-           complaint       1.00      0.50      0.67         2
-             goodbye       0.43      1.00      0.60         3
-            greeting       1.00      0.33      0.50         3
-       human_support       1.00      0.67      0.80         3
-        order_status       0.67      1.00      0.80         2
-product_availability       0.67      0.67      0.67         3
-       product_price       1.00      1.00      1.00         2
-              thanks       1.00      0.50      0.67         2
+      business_hours       0.62      0.83      0.71         6
+           complaint       1.00      0.67      0.80         6
+             goodbye       1.00      0.50      0.67         6
+            greeting       0.75      0.50      0.60         6
+       human_support       0.67      0.67      0.67         6
+        order_status       0.67      0.67      0.67         6
+product_availability       0.83      0.83      0.83         6
+       product_price       0.56      0.83      0.67         6
+              thanks       0.75      1.00      0.86         6
 
-            accuracy                           0.68        22
-           macro avg       0.81      0.69      0.69        22
-        weighted avg       0.80      0.68      0.68        22
+            accuracy                           0.72        54
+           macro avg       0.76      0.72      0.72        54
+        weighted avg       0.76      0.72      0.72        54

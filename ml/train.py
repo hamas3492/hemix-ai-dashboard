@@ -29,6 +29,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (accuracy_score, classification_report,
                              confusion_matrix, f1_score, precision_score,
@@ -57,7 +58,7 @@ def pipelines() -> dict[str, Pipeline]:
     return {
         "Multinomial Naive Bayes": Pipeline([("tfidf", vec()), ("clf", MultinomialNB())]),
         "Logistic Regression": Pipeline([("tfidf", vec()), ("clf", LogisticRegression(max_iter=1000))]),
-        "Linear SVM": Pipeline([("tfidf", vec()), ("clf", LinearSVC())]),
+        "Linear SVM": Pipeline([("tfidf", vec()), ("clf", CalibratedClassifierCV(LinearSVC(), cv=3))]),
     }
 
 
