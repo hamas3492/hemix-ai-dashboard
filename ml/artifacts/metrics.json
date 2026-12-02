@@ -1,0 +1,56 @@
+{
+  "evaluated_at": "2026-12-02T06:39:57.827362+00:00",
+  "dataset": "dataset_template.csv",
+  "rows": 108,
+  "intents": [
+    "business_hours",
+    "complaint",
+    "goodbye",
+    "greeting",
+    "human_support",
+    "order_status",
+    "product_availability",
+    "product_price",
+    "thanks"
+  ],
+  "best_model": "Linear SVM",
+  "split": {
+    "test_size": 0.2,
+    "folds": 5,
+    "random_state": 42
+  },
+  "metrics": {
+    "Linear SVM": {
+      "accuracy": 0.6818,
+      "precision": 0.8069,
+      "recall": 0.6852,
+      "f1": 0.6889
+    }
+  },
+  "comparison": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 0.5909,
+      "precision": 0.7751,
+      "recall": 0.6111,
+      "f1": 0.6284,
+      "cv_f1": 0.4284
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.5909,
+      "precision": 0.7537,
+      "recall": 0.6111,
+      "f1": 0.6169,
+      "cv_f1": 0.4386
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.6818,
+      "precision": 0.8069,
+      "recall": 0.6852,
+      "f1": 0.6889,
+      "cv_f1": 0.4762
+    }
+  ]
+}

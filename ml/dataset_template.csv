@@ -1,0 +1,109 @@
+text,intent,language
+hello,greeting,English
+hi there,greeting,English
+good morning,greeting,English
+"hey, are you there",greeting,English
+السلام علیکم,greeting,Urdu
+ہیلو,greeting,Urdu
+صبح بخیر,greeting,Urdu
+کیا آپ موجود ہیں,greeting,Urdu
+assalam o alaikum,greeting,Roman Urdu
+hello bhai,greeting,Roman Urdu
+subah bakhair,greeting,Roman Urdu
+aoa kya haal hai,greeting,Roman Urdu
+bye,goodbye,English
+"goodbye, thanks",goodbye,English
+see you later,goodbye,English
+talk to you tomorrow,goodbye,English
+خدا حافظ,goodbye,Urdu
+الوداع,goodbye,Urdu
+پھر ملیں گے,goodbye,Urdu
+کل بات کریں گے,goodbye,Urdu
+khuda hafiz,goodbye,Roman Urdu
+allah hafiz,goodbye,Roman Urdu
+phir milenge,goodbye,Roman Urdu
+kal baat karte hain,goodbye,Roman Urdu
+where is my order,order_status,English
+has my parcel shipped,order_status,English
+track my delivery,order_status,English
+when will my order arrive,order_status,English
+میرا آرڈر کہاں ہے,order_status,Urdu
+پارسل بھیج دیا کیا,order_status,Urdu
+ڈیلیوری کب ہو گی,order_status,Urdu
+آرڈر ٹریک کریں,order_status,Urdu
+mera order kahan hai,order_status,Roman Urdu
+parcel bhej diya kya,order_status,Roman Urdu
+delivery kab hogi,order_status,Roman Urdu
+order track karna hai,order_status,Roman Urdu
+how much is this,product_price,English
+what is the price,product_price,English
+cost of the shirt,product_price,English
+price please,product_price,English
+اس کی قیمت کیا ہے,product_price,Urdu
+قیمت بتائیں,product_price,Urdu
+شلٹ کا ریٹ کیا ہے,product_price,Urdu
+کتنی قیمت ہے,product_price,Urdu
+is ki qeemat kya hai,product_price,Roman Urdu
+price kya hai,product_price,Roman Urdu
+shirt ka rate batao,product_price,Roman Urdu
+kitne ka hai,product_price,Roman Urdu
+is it in stock,product_availability,English
+do you have this in black,product_availability,English
+is this available,product_availability,English
+any stock left,product_availability,English
+یہ اسٹاک میں ہے,product_availability,Urdu
+کیا یہ بلیک میں موجود ہے,product_availability,Urdu
+دستیاب ہے کیا,product_availability,Urdu
+اسٹاک باقی ہے,product_availability,Urdu
+ye stock mein hai,product_availability,Roman Urdu
+black mein available hai,product_availability,Roman Urdu
+mojood hai kya,product_availability,Roman Urdu
+stock bacha hai,product_availability,Roman Urdu
+what are your timings,business_hours,English
+when do you open,business_hours,English
+are you open on sunday,business_hours,English
+closing time,business_hours,English
+آپ کے اوقات کار کیا ہیں,business_hours,Urdu
+کب کھلتے ہیں,business_hours,Urdu
+اتوار کو کھلا ہوتا ہے,business_hours,Urdu
+بند کب ہوتے ہیں,business_hours,Urdu
+aap ke timings kya hain,business_hours,Roman Urdu
+kab khulte hain,business_hours,Roman Urdu
+sunday ko open hota hai,business_hours,Roman Urdu
+band kab hote hain,business_hours,Roman Urdu
+my order is damaged,complaint,English
+this is wrong item,complaint,English
+i want to complain,complaint,English
+product is not working,complaint,English
+میرا آرڈر خراب آیا ہے,complaint,Urdu
+غلط چیز بھیج دی,complaint,Urdu
+شکایت کرنی ہے,complaint,Urdu
+پروڈکٹ کام نہیں کر رہی,complaint,Urdu
+mera order kharab aya hai,complaint,Roman Urdu
+ghalat item bheja hai,complaint,Roman Urdu
+shikayat karni hai,complaint,Roman Urdu
+product kaam nahi kar raha,complaint,Roman Urdu
+i want to talk to a human,human_support,English
+connect me to support,human_support,English
+agent please,human_support,English
+real person needed,human_support,English
+مجھے کسی انسان سے بات کرنی ہے,human_support,Urdu
+سپورٹ سے رابطہ کریں,human_support,Urdu
+ایجنٹ سے بات کروائیں,human_support,Urdu
+کوئی شخص چاہیے,human_support,Urdu
+insan se baat karni hai,human_support,Roman Urdu
+support se connect karo,human_support,Roman Urdu
+agent chahiye,human_support,Roman Urdu
+koi banda bhejo,human_support,Roman Urdu
+thank you,thanks,English
+thanks a lot,thanks,English
+appreciate it,thanks,English
+"great, thanks",thanks,English
+شکریہ,thanks,Urdu
+بہت شکریہ,thanks,Urdu
+آپ کا احسان ہے,thanks,Urdu
+بہت اچھا، شکریہ,thanks,Urdu
+shukriya,thanks,Roman Urdu
+bohat shukriya,thanks,Roman Urdu
+meherbani,thanks,Roman Urdu
+"zabardast, shukriya",thanks,Roman Urdu

@@ -1,0 +1,8 @@
+text,actual,predicted
+thank you,thanks,goodbye
+assalam o alaikum,greeting,goodbye
+صبح بخیر,greeting,goodbye
+real person needed,human_support,goodbye
+اتوار کو کھلا ہوتا ہے,business_hours,product_availability
+میرا آرڈر خراب آیا ہے,complaint,order_status
+do you have this in black,product_availability,business_hours
